@@ -1,7 +1,7 @@
 ### Download files from below links for each model.
 * CFA635: https://www.crystalfontz.com/products/document/3767/635_firmware_v2.5_field_upgrade_kit.zip
 
-### *** FOR CFA635 USB (KU/XES) MODULES to SERIAL MODULE ***
+### *** For CFA635 USB (KU/XES) modules to SERIAL module ***
 If you have pins connected to the Display's H1 header, bootloader mode will drive those lines low. 
 We recommend that you disconnect any non-critical (for example, RESET) pins before entering bootloader mode.
 
